@@ -17,7 +17,7 @@ SIZE = 32
 SS = 16
 K = SS
 
-ROOT = r"D:\PC_mouse\paw_cursor"
+ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "cursors")
 BUILD = os.path.join(ROOT, "build")
 os.makedirs(OUT, exist_ok=True)
